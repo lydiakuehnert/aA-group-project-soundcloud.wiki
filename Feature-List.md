@@ -41,8 +41,3 @@
 
 * Users should be able to search for Products or sellers.
 * Users should be able to view the results of their search.
-
-
-## 7. Bonus: Playing Music
-
-* Users should be able to play songs before purchasing.
