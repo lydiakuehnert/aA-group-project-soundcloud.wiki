@@ -23,21 +23,13 @@
 * Users should be able to delete their review from a Product.
 
 
-## 4. Shopping Cart
-
-* Users should be able to view all products added to their cart.
-* Users should be able to add products to their shopping cart.
-* Users should be able to remove products from their shopping cart.
-* Users should be able to preform a "transaction" to complete their purchase.
-
-
-## 5. Wishlist
-* Users should be able to view all of their wishlisted products.
-* Users should be able to wishlisted products.
-* Users should be able to delete products from their Wishlist.
-
-
-## 6. Bonus: Search
+## 4. Search
 
 * Users should be able to search for Products or sellers.
 * Users should be able to view the results of their search.
+
+
+## 5. Tags
+
+* Users can add an existing tag to a product from a dropdown.
+* Users can view the tags associated with a product on the product page.
