@@ -3,8 +3,8 @@
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in (like writing reviews and adding to their cart).
-* Logged in users are directed to their profile page which displays their wishlist.
-* Logged out users are directed to a page displaying all products.
+* Logged in users are directed to their profile page which displays the home page with change in the navbar.
+* Logged out users are directed to a page displaying home page.
 
 
 ## 2. Products
