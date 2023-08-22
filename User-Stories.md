@@ -73,3 +73,32 @@
   * When I'm on the `/products/user` page:
     * I can click "Delete" to permanently delete a product I have created.
       * So that when I realize I shouldn't have made my music public, I can easily remove it.
+
+
+## Reviews
+
+### Create Reviews
+
+* As a logged in user, I want to be able to create new reviews about a product.
+  * When I'm on the `/products/:id` page:
+    * I can write and submit a new review as long as I haven't submitted one already on that particular product.
+
+### Viewing Reviews
+
+* As a logged in _or_ logged out user, I want to be able to view all reviews associated with a product.
+  * When I'm on the `/products/:id` page:
+    * I can view all reviews associated with a product.
+
+### Updating Reviews
+
+* As a logged in user, I want to be able to edit my reviews by clicking an Edit button associated with the review.
+  * When I'm on the `/products/:id` page:
+    * I can click "Edit" to make permanent changes to reviews I have created.
+      * So that I can fix any errors I make in my review.
+
+### Deleting Reviews
+
+* As a logged in user, I want to be able to delete my reviews by clicking a Delete button associated with the review.
+  * When I'm on the `/products/:id` page:
+    * I can click "Delete" to permanently delete a review I have created.
+      * So that when I realize I shouldn't have written that review, I can easily remove it.
