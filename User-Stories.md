@@ -39,7 +39,7 @@
       * So that I can easily log out to keep my information secure.
 
 
-## FauxTweets
+## Products
 
 ### Create Products
 
