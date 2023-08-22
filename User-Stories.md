@@ -133,5 +133,5 @@
 * As a logged in or logged out user, I want to be able to view the tags on an existing product. 
   * When I'm on the `/products/:id` page:
     * I can view all tags associated with a product.
-  * When I'm on the '/products/:tag_id page:
+  * When I'm on the '/products/:tag_id' page:
     * I can view all products associated with a tag. 
