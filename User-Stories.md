@@ -39,99 +39,96 @@
       * So that I can easily log out to keep my information secure.
 
 
-## Products
+## Songs
 
-### Create Products
+### Create Songs
 
-* As a logged in user, I want to be able to create new products.
-  * When I'm on the `/products/new` page:
-    * I can write and submit a new product.
+* As a logged in user, I want to be able to upload new songs.
+  * When I'm on the `/songs/new` page:
+    * I can upload and submit a new song.
       * So that I can share my music with the world.
-    * Once I've created the product, I should be redirected to its product detail page.
+    * Once I've created the song, I should be redirected to its song detail page.
 
-### Viewing Products
+### Viewing Songs
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of products.
-  * When I'm on the `/products` page:
-    * I can view the ten most recently created products.
-      * So that I can review and read other artists' products.
+* As a logged in _or_ logged out user, I want to be able to view a selection of songs.
+  * When I'm on the `/songs` page:
+    * I can view the ten most recently created songs.
+      * So that I can comment on and listen to other artists' songs.
 
-* As a logged in _or_ logged out user, I want to be able to view a specific product and its associated reviews and tags.
-  * When I'm on the `/products/:id` page:
-    * I can view the details of the product, as well as the associated reviews and tags.
-      * So that I can read and interact with the products of other artists, and add my own reviews and tags.
+* As a logged in _or_ logged out user, I want to be able to view a specific song and its associated comments and likes.
+  * When I'm on the `/songs/:id` page:
+    * I can view the details of the song, as well as the associated comments and likes.
+      * So that I can listen to and interact with the songs of other artists, and add my own comments and likes.
 
-### Updating Products
+### Updating Songs
 
-* As a logged in user, I want to be able to edit my products by clicking an Edit button associated with the products.
-  * When I'm on the `/products/user` page:
-    * I can click "Edit" to make permanent changes to products I have created.
-      * So that I can fix any errors I make in my products.
+* As a logged in user, I want to be able to edit my songs by clicking an Edit button associated with the songs.
+  * When I'm on the `/songs/user` page:
+    * I can click "Edit" to make permanent changes to songs I have uploaded.
+      * So that I can fix any errors I make in my songs.
 
-### Deleting Products
+### Deleting Songs
 
-* As a logged in user, I want to be able to delete my products by clicking a Delete button associated with the product.
-  * When I'm on the `/products/user` page:
-    * I can click "Delete" to permanently delete a product I have created.
+* As a logged in user, I want to be able to delete my songs by clicking a Delete button associated with the song.
+  * When I'm on the `/songs/user` page:
+    * I can click "Delete" to permanently delete a song I have uploaded.
       * So that when I realize I shouldn't have made my music public, I can easily remove it.
-    * I want to be prompted to confirm deleting a product before it happens.
+    * I want to be prompted to confirm deleting a song before it happens.
 
 
-## Reviews
+## Comments
 
-### Create Reviews
+### Create Comments
 
-* As a logged in user, I want to be able to create new reviews about a product.
-  * When I'm on the `/products/:id` page:
-    * I can write and submit a new review as long as I haven't submitted one already on that particular product.
-    * As an authenticated user, when posting a review, I want to set a star rating from 1 to 5.
-    * As an authenticated user, when posting a review, if I forgot to enter text or a rating for the message, I want to see a friendly error.
+* As a logged in user, I want to be able to create new comments about a product.
+  * When I'm on the `/songs/:id` page:
+    * I can write and submit a new comment as long as I haven't submitted one already on that particular product.
+    * As an authenticated user, when posting a review, if I forgot to enter text for the message, I want to see a friendly error.
 
-### Viewing Reviews
+### Viewing Comments
 
-* As a logged in _or_ logged out user, I want to be able to view all reviews associated with a product.
-  * When I'm on the `/products/:id` page:
-    * I can view all reviews associated with a product.
+* As a logged in _or_ logged out user, I want to be able to view all comments associated with a song.
+  * When I'm on the `/songs/:id` page:
+    * I can view all comments associated with a product.
 
-### Updating Reviews
+### Updating Comments
 
-* As a logged in user, I want to be able to edit my reviews by clicking an Edit button associated with the review.
-  * When I'm on the `/products/:id` page:
-    * I can click "Edit" to make permanent changes to reviews I have created.
-      * So that I can fix any errors I make in my review.
+* As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with the comment.
+  * When I'm on the `/songs/:id` page:
+    * I can click "Edit" to make permanent changes to comments I have created.
+      * So that I can fix any errors I make in my comment.
 
-### Deleting Reviews
+### Deleting Comments
 
-* As a logged in user, I want to be able to delete my reviews by clicking a Delete button associated with the review.
-  * When I'm on the `/products/:id` page:
-    * I can click "Delete" to permanently delete a review I have created.
-      * So that when I realize I shouldn't have written that review, I can easily remove it.
-    * I want to be prompted to confirm deleting a product before it happens.
+* As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the comment.
+  * When I'm on the `/songs/:id` page:
+    * I can click "Delete" to permanently delete a comment I have created.
+      * So that when I realize I shouldn't have written that comment, I can easily remove it.
+    * I want to be prompted to confirm deleting a comment before it happens.
 
 
 ## Search
 
-### Searching Products
+### Searching Songs
 
-* Users should be able to search for products by the track name and artist name  of a product in a search bar on the homepage.
+* Users should be able to search for products by the track name and artist name  of a song in a search bar on the homepage.
 
-### Searching Tags
+### Viewing Songs
 
-* Users should be able to search for products by tags on a product in a search bar on the homepage.
+* Users should be able to view the results of their search.
 
 
-## Tags
+## Likes
 
-### Creating Tags
+### Creating Likes
 
-* As a logged in user, I want to be able to add a tag to an existing product.
-  * When I'm on the `/products/:id` page:
-    * I can use a dropdown to search tags and choose one to add to a product.
+* As a logged in user, I want to be able to like and unlike to an existing song.
+  * When I'm on the `/songs/:id` page:
+    * I can use a button to like and unlike a song.
 
-### Viewing Tags
+### Viewing Likes
 
-* As a logged in or logged out user, I want to be able to view the tags on an existing product. 
-  * When I'm on the `/products/:id` page:
-    * I can view all tags associated with a product.
-  * When I'm on the `/products/:tag_id` page:
-    * I can view all products associated with a tag. 
+* As a logged in or logged out user, I want to be able to view the likes on an existing song. 
+  * When I'm on the `/songs/:id` page:
+    * I can view the number of likes of a particular song.
