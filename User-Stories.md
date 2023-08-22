@@ -51,9 +51,9 @@
 
 ### Viewing Songs
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of songs.
-  * When I'm on the `/songs` page:
-    * I can view the ten most recently created songs.
+* As a logged in _or_ logged out user, I want to be able to view all songs.
+  * When I'm on the `/` page:
+    * I can view all the songs.
       * So that I can comment on and listen to other artists' songs.
 
 * As a logged in _or_ logged out user, I want to be able to view a specific song and its associated comments and likes.
