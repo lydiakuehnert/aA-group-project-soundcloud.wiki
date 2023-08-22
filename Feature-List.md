@@ -25,7 +25,7 @@
 
 ## 4. Search
 
-* Users should be able to search for Products or sellers.
+* Users should be able to search for Products or tags.
 * Users should be able to view the results of their search.
 
 
