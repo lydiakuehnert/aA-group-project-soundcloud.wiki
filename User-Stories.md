@@ -113,7 +113,7 @@
 
 ### Searching Products
 
-* Users should be able to search for products by the track name  of a product in a search bar on the homepage.
+* Users should be able to search for products by the track name and artist name  of a product in a search bar on the homepage.
 
 ### Searching Tags
 
