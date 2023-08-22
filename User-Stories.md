@@ -47,6 +47,7 @@
   * When I'm on the `/products/new` page:
     * I can write and submit a new product.
       * So that I can share my music with the world.
+    * Once I've created the product, I should be redirected to its product detail page.
 
 ### Viewing Products
 
@@ -73,6 +74,7 @@
   * When I'm on the `/products/user` page:
     * I can click "Delete" to permanently delete a product I have created.
       * So that when I realize I shouldn't have made my music public, I can easily remove it.
+    * I want to be prompted to confirm deleting a product before it happens.
 
 
 ## Reviews
@@ -82,6 +84,8 @@
 * As a logged in user, I want to be able to create new reviews about a product.
   * When I'm on the `/products/:id` page:
     * I can write and submit a new review as long as I haven't submitted one already on that particular product.
+    * As an authenticated user, when posting a review, I want to set a star rating from 1 to 5.
+    * As an authenticated user, when posting a review, if I forgot to enter text or a rating for the message, I want to see a friendly error.
 
 ### Viewing Reviews
 
@@ -102,3 +106,4 @@
   * When I'm on the `/products/:id` page:
     * I can click "Delete" to permanently delete a review I have created.
       * So that when I realize I shouldn't have written that review, I can easily remove it.
+    * I want to be prompted to confirm deleting a product before it happens.
