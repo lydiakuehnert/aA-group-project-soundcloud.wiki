@@ -44,7 +44,7 @@
 ### Create Products
 
 * As a logged in user, I want to be able to create new products.
-  * When I'm on the `/create-product` page:
+  * When I'm on the `/products/new` page:
     * I can write and submit a new product.
       * So that I can share my music with the world.
 
@@ -62,14 +62,14 @@
 
 ### Updating Products
 
-* As a logged in user, I want to be able to edit my products by clicking an Edit button associated with the products anywhere that my product appears.
-  * When I'm on the `/products`, `/products/:id`, or `/users/:id/products` pages:
+* As a logged in user, I want to be able to edit my products by clicking an Edit button associated with the products.
+  * When I'm on the `/products/user` page:
     * I can click "Edit" to make permanent changes to products I have created.
       * So that I can fix any errors I make in my products.
 
 ### Deleting Products
 
-* As a logged in user, I want to be able to delete my products by clicking a Delete button associated with the product anywhere that my product appears.
-  * When I'm on the `/products`, `/products/:id`, or `/users/:id/products` pages:
+* As a logged in user, I want to be able to delete my products by clicking a Delete button associated with the product.
+  * When I'm on the `/products/user` page:
     * I can click "Delete" to permanently delete a product I have created.
       * So that when I realize I shouldn't have made my music public, I can easily remove it.
