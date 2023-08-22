@@ -118,3 +118,18 @@
 ### Searching Tags
 
 * Users should be able to search for products by tags on a product in a search bar on the homepage.
+
+
+## Tags
+
+### Creating Tags
+
+* As a logged in user, I want to be able to add a tag to an existing product.
+  * When I'm on the `/products/:id` page:
+    * I can use a dropdown to search tags and choose one to add to a product.
+
+### Viewing Tags
+
+* As a logged in or logged out user, I want to be able to view the tags on an existing product. 
+  * When I'm on the `/products/:id` page:
+    * I can view all tags associated with a product.
