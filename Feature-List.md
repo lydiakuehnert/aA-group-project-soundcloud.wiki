@@ -7,29 +7,29 @@
 * Logged out users are directed to a page displaying home page.
 
 
-## 2. Products
+## 2. Songs
 
-* Users should be able to view all Products.
-* Users should be able to create a Product.
-* Users should be able to update their Product(s).
-* Users should be able to delete their Product(s).
+* Users should be able to view all Songs.
+* Users should be able to upload songs.
+* Users should be able to update their uploaded Song(s).
+* Users should be able to delete their uploaded Song(s).
 
 
-## 3. Reviews
+## 3. Comments
 
-* Users should be able to view all reviews on a Product.
-* Users should be able to create a review for a Product.
-* Users should be able to update their review for a Product.
-* Users should be able to delete their review from a Product.
+* Users should be able to view all comments on a Song.
+* Users should be able to create a comment for a Song.
+* Users should be able to update their comment for a Song.
+* Users should be able to delete their comment from a Song.
 
 
 ## 4. Search
 
-* Users should be able to search for Products or tags.
+* Users should be able to search for songs by artist or song name.
 * Users should be able to view the results of their search.
 
 
-## 5. Tags
+## 5. Likes
 
-* Users can add an existing tag to a product from a dropdown.
-* Users can view the tags associated with a product on the product page.
+* Users can like and unlike a song.
+* Users can view the likes on a song.
