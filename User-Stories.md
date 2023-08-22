@@ -107,3 +107,14 @@
     * I can click "Delete" to permanently delete a review I have created.
       * So that when I realize I shouldn't have written that review, I can easily remove it.
     * I want to be prompted to confirm deleting a product before it happens.
+
+
+## Search
+
+### Searching Products
+
+* Users should be able to search for products by the track name  of a product in a search bar on the homepage.
+
+### Searching Tags
+
+* Users should be able to search for products by tags on a product in a search bar on the homepage.
