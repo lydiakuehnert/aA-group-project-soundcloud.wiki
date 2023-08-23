@@ -1,1 +1,1 @@
-![bandcampdiagram4](https://github.com/lydiakuehnert/aA-group-project-bandcamp/assets/125014012/317f7990-e5fc-4cb7-9754-c7901a40ed6b)
+![dbschemareal](https://github.com/lydiakuehnert/aA-group-project-soundcloud/assets/125014012/44786121-52f7-44b9-b0d1-d8b84e767e5c)
