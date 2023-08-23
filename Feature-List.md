@@ -33,3 +33,8 @@
 
 * Users can like and unlike a song.
 * Users can view the likes on a song.
+
+## 6. Audio
+
+* Users can choose a song to listen to
+* Users should be able to listen to a song without pause while changing pages
