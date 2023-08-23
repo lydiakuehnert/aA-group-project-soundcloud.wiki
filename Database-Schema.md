@@ -1,2 +1,2 @@
 
-![dbschemareal](https://github.com/lydiakuehnert/aA-group-project-soundcloud/assets/125014012/abda2a19-49f0-4e72-8d11-7604b6eb3dc5)
+![bandcampdb](https://github.com/lydiakuehnert/aA-group-project-soundcloud/assets/125014012/f4ac8563-18a1-41fa-b4d2-1bdafa1787e5)
