@@ -132,3 +132,9 @@
 * As a logged in or logged out user, I want to be able to view the likes on an existing song. 
   * When I'm on the `/songs/:id` page:
     * I can view the number of likes of a particular song.
+
+## Audio
+
+### Listen to song 
+* Anyone should be able to choose and listen to an existing song
+  * Audio should be continuous while changing pages
