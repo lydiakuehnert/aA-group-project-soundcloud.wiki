@@ -34,7 +34,7 @@ store = {
       },
     },
     // When on the user's reviews, use the user slice.
-    // *Need to get all user's reviews to check against in 
+    // *Need to get all user's reviews for??? (unsure of use)
     // user: {
     //  [reviewId]: {
     //  reviewData,
@@ -44,7 +44,7 @@ store = {
     //   Spot: {
     //    spotData,
     //   },
-   // },
+    // },
   },
 };
 ```
