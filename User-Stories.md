@@ -83,14 +83,14 @@
 
 * As a logged in user, I want to be able to create new comments about a product.
   * When I'm on the `/songs/:id` page:
-    * I can write and submit a new comment as long as I haven't submitted one already on that particular product.
-    * As an authenticated user, when posting a review, if I forgot to enter text for the message, I want to see a friendly error.
+    * I can write and submit a new comment as long as I haven't submitted one already on that particular song.
+    * As an authenticated user, when posting a comment, if I forgot to enter text for the message, I want to see a friendly error.
 
 ### Viewing Comments
 
 * As a logged in _or_ logged out user, I want to be able to view all comments associated with a song.
   * When I'm on the `/songs/:id` page:
-    * I can view all comments associated with a product.
+    * I can view all comments associated with a song.
 
 ### Updating Comments
 
